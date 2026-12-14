@@ -16,6 +16,8 @@ Ward-Beck Systems M441, 1970|3. Wiki page: [M441 on WBSps.ca](https://wardbecksy
 
 **On the WBSps forum (2006|39 - 2014|47):** [29 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [3 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 <!-- /module data -->
 
 ## Photos
