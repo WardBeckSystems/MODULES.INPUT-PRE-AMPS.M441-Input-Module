@@ -4,7 +4,7 @@
 
 ## M402B+M402C+M441 - Effects Equalizer - 40436551
 
-**SOLD** · $908.76 · 2021|54-10-24 · Sainte-Ursule, Canada · [details](<M402B - 40436551/item.md>)
+**SOLD** · $908.57 · 2021|54-10-23 · Sainte-Ursule, Canada · [details](<M402B - 40436551/item.md>)
 
 <a href="M402B%20-%2040436551/40436551%20-%2001.jpg"><img src="M402B%20-%2040436551/40436551%20-%2001.jpg" width="200" alt="M402B+M402C+M441 - Effects Equalizer - 40436551 - 01.jpg"></a>
 <a href="M402B%20-%2040436551/40436551%20-%2002.jpg"><img src="M402B%20-%2040436551/40436551%20-%2002.jpg" width="200" alt="M402B+M402C+M441 - Effects Equalizer - 40436551 - 02.jpg"></a>
@@ -14,7 +14,7 @@
 
 ## M420+M441 - Reverb Return - 39801365
 
-**SOLD** · $2,326.43 · 2021|54-04-03 · Montreal, Canada · [details](<M420 - 39801365/item.md>)
+**SOLD** · $2,325.94 · 2021|54-04-03 · Montreal, Canada · [details](<M420 - 39801365/item.md>)
 
 <a href="M420%20-%2039801365/39801365%20-%2001.jpg"><img src="M420%20-%2039801365/39801365%20-%2001.jpg" width="200" alt="M420+M441 - Reverb Return - 39801365 - 01.jpg"></a>
 
